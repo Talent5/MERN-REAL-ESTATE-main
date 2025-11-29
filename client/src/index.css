@@ -1,0 +1,119 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #EB5B38;
+  --secondary: #347CCB;
+  --dark: #272A2D;
+  --light: #E6E4DC;
+}
+
+html {
+  @apply overflow-x-hidden;
+}
+
+body {
+  @apply bg-[#E6E4DC] text-[#272A2D] overflow-x-hidden;
+}
+
+/* Buttons */
+.btn-primary {
+  @apply px-4 py-2 bg-[#EB5B38] text-[#E6E4DC] rounded-lg hover:bg-[#EB5B38]/90 transition-colors;
+}
+
+.btn-secondary {
+  @apply px-4 py-2 bg-[#347CCB] text-[#E6E4DC] rounded-lg hover:bg-[#347CCB]/90 transition-colors;
+}
+
+.btn-outline {
+  @apply px-4 py-2 border border-[#272A2D] text-[#272A2D] rounded-lg hover:bg-[#272A2D] hover:text-[#E6E4DC] transition-colors;
+}
+
+/* Form elements */
+input, textarea, select {
+  @apply rounded-lg border border-[#E6E4DC]/60 focus:border-[#347CCB] focus:ring-1 focus:ring-[#347CCB] outline-none transition duration-200;
+}
+
+/* Cards */
+.card {
+  @apply bg-[#E6E4DC] rounded-xl shadow-md border border-[#E6E4DC]/60 overflow-hidden;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  @apply text-[#272A2D] font-semibold;
+}
+
+/* Container for screen content */
+.content-container {
+  @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+/* Badge styles */
+.badge-primary {
+  @apply bg-[#EB5B38] text-[#E6E4DC] px-2 py-1 rounded-full text-xs font-medium;
+}
+
+.badge-secondary {
+  @apply bg-[#347CCB] text-[#E6E4DC] px-2 py-1 rounded-full text-xs font-medium;
+}
+
+.badge-dark {
+  @apply bg-[#272A2D] text-[#E6E4DC] px-2 py-1 rounded-full text-xs font-medium;
+}
+
+.badge-light {
+  @apply bg-[#E6E4DC] text-[#272A2D] px-2 py-1 rounded-full text-xs font-medium;
+}
+
+/* Section styles */
+.section {
+  @apply py-12;
+}
+
+.section-title {
+  @apply text-3xl font-bold mb-8 text-center;
+}
+
+.section-title::after {
+  content: "";
+  @apply block w-24 h-1 bg-[#EB5B38] mx-auto mt-4 rounded-full;
+}
+
+/* Link styles */
+a {
+  @apply text-[#347CCB] hover:text-[#EB5B38] transition-colors;
+}
+
+/* Header spacing utilities */
+.header-spacing {
+  @apply pt-16 sm:pt-20;
+}
+
+/* Hero section with header offset */
+.hero-section {
+  @apply pt-16 sm:pt-20 pb-12 sm:pb-16 lg:pb-20;
+}
+
+/* Full height minus header */
+.full-height-minus-header {
+  min-height: calc(100vh - 4rem);
+}
+
+@media (min-width: 640px) {
+  .full-height-minus-header {
+    min-height: calc(100vh - 5rem);
+  }
+}
+
+/* Ensure dropdowns appear above other content */
+.dropdown-menu {
+  @apply z-[110];
+}
+
+/* Smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
